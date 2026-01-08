@@ -1,0 +1,46 @@
+frontend/
+├── lib/
+│   ├── main.dart
+│   ├── models/
+│   │   ├── dashboard_option.dart
+│   │   ├── geolocation/
+│   │   │   └── location_model.dart
+│   │   ├── analysis/
+│   │   │   ├── overlay_analysis.dart
+│   │   │   └── gis_analysis.dart
+│   │   ├── fieldbook/
+│   │   │   └── field_note.dart
+│   │   └── database/
+│   │       └── database_model.dart
+│   ├── screens/
+│   │   ├── dashboard_screen.dart
+│   │   ├── geolocation/
+│   │   │   ├── geolocation_screen.dart
+│   │   │   └── components/
+│   │   │       ├── search_bar.dart
+│   │   │       └── map_controls.dart
+│   │   ├── analysis/
+│   │   │   ├── overlay_analysis_screen.dart
+│   │   │   └── gis_analysis_screen.dart
+│   │   ├── fieldbook/
+│   │   │   └── field_book_screen.dart
+│   │   ├── point_finder/
+│   │   │   └── point_finder_screen.dart
+│   │   ├── schedule/
+│   │   │   └── schedule_screen.dart
+│   │   └── database/
+│   │       └── database_management_screen.dart
+│   ├── services/
+│   │   ├── geolocation/
+│   │   │   ├── location_service.dart
+│   │   │   └── map_service.dart
+│   │   ├── analysis/
+│   │   │   └── gis_service.dart
+│   │   ├── database/
+│   │   │   └── database_service.dart
+│   │   └── api/
+│   │       └── api_client.dart
+│   └── utils/
+       ├── constants.dart
+       ├── theme.dart
+       └── helpers.dart
